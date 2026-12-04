@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Non-Accessible Version | Mesopotamian Heritage</title>
+    <style>
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #888888;
+            font-family: Arial, sans-serif;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .page {
+            width: min(900px, calc(100% - 2rem));
+            margin: 30px auto;
+        }
+
+        .warning {
+            padding: 14px;
+            background: #fff1bd;
+            color: #3b2b00;
+            font-weight: bold;
+        }
+
+        .menu span {
+            margin-right: 20px;
+            color: #888888;
+            cursor: pointer;
+        }
+
+        .photo {
+            width: min(400px, 100%);
+            aspect-ratio: 8 / 3;
+        }
+
+        input {
+            padding: 10px;
+        }
+
+        .submit {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #e8e8e8;
+            color: #888888;
+            cursor: pointer;
+        }
+
+        *:focus {
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="warning">
+            Intentional Non-Accessible Version — this page demonstrates accessibility failures for educational testing and comparison only. Return to the accessible <a href="index.html">Mesopotamian Heritage Project</a>.
+        </div>
+
+        <div style="font-size: 30px; font-weight: bold;">Mesopotamian Heritage</div>
+        <div class="menu">
+            <span onclick="document.getElementById('history').scrollIntoView()">History</span>
+            <span onclick="document.getElementById('newsletter').scrollIntoView()">Newsletter</span>
+        </div>
+
+        <div id="history">
+            <h3>Ancient Mesopotamia</h3>
+            <p>Mesopotamia was home to several early civilizations between the Tigris and Euphrates rivers.</p>
+            <img class="photo"
+                 src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Nasiriyah_banner_Ziggurat_of_Ur.png">
+            <div style="font-size: 22px; font-weight: bold;">Sumerians</div>
+            <p>The Sumerians developed cuneiform writing and built monumental architecture.</p>
+        </div>
+
+        <div id="newsletter">
+            <h3>Newsletter</h3>
+            <p>Sign up for project updates.</p>
+            <input type="text" placeholder="Your name">
+            <br><br>
+            <input type="email" placeholder="Your email">
+            <br><br>
+            <div class="submit" onclick="document.getElementById('feedback').innerHTML='Thanks for signing up!'">
+                Subscribe
+            </div>
+            <p id="feedback"></p>
+        </div>
+    </div>
+</body>
+</html>

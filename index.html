@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An accessible introduction to Mesopotamian civilizations and mythology.">
+    <title>Mesopotamian Heritage | History and Mythology</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <h1>Mesopotamian Heritage Project</h1>
+        <p>Exploring the Cradle of Civilization</p>
+        <nav aria-label="Main navigation">
+            <ul class="site-nav">
+                <li><a href="#civilizations">Civilizations</a></li>
+                <li><a href="#deities">Deities</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+                <li><a href="#accessibility-report">Accessibility report</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section id="civilizations" aria-labelledby="civilizations-heading">
+            <h2 id="civilizations-heading">Major civilizations</h2>
+            <p>Discover the historic societies that flourished between the Tigris and Euphrates rivers.</p>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Nasiriyah_banner_Ziggurat_of_Ur.png"
+                         alt="The ancient Sumerian Ziggurat of Ur in southern Iraq" width="600" height="180"
+                         loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Sumerians</h3>
+                        <p>The creators of cuneiform writing, monumental architecture, and sophisticated irrigation networks in southern Mesopotamia.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Ishtar_Gate_Babylon_Iraq.jpg"
+                         alt="The blue Ishtar Gate at the archaeological site of Babylon, Iraq" width="600" height="180"
+                         loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Babylonians</h3>
+                        <p>Famed for the Code of Hammurabi, advances in mathematics and astronomy, and the city of Babylon.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="lamassu-photo"
+                         src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Lamassu_%28Winged_Bull%29_of_Throne_Room_of_Palace_of_Sargon_II%2C_Khorsabad%2C_Assyria_%2828015962290%29.jpg"
+                         alt="Assyrian lamassu, a winged bull guardian from the palace of Sargon II at Khorsabad"
+                         width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Assyrians</h3>
+                        <p>Renowned for their administrative state, military organization, and the library of Ashurbanipal.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="deities" aria-labelledby="deities-heading">
+            <h2 id="deities-heading">Anunnaki pantheon</h2>
+            <p>Meet several deities worshipped across ancient Mesopotamian religious traditions.</p>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/God_Ea%2C_also_Enki%2C_holding_a_cup_with_overflowing_water._From_Iraq._Pergamon_Museum.jpg"
+                         alt="Ancient relief of Enki, also called Ea, holding flowing water" width="600" height="180"
+                         loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Enki (Ea)</h3>
+                        <p>God of wisdom, freshwater, crafts, and creation.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Terracotta_plaque_showing_the_Goddess_Ishtar_standing_on_a_lion._From_Iraq._18th-17th_century_BCE._Pergamon_Museum.jpg"
+                         alt="Ancient terracotta plaque showing Inanna, also called Ishtar, standing on a lion"
+                         width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Inanna (Ishtar)</h3>
+                        <p>Queen of Heaven, goddess of love, beauty, and warfare.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Tablet_of_Shamash_relief.jpg"
+                         alt="Babylonian relief depicting Shamash, the sun god known to Sumerians as Utu"
+                         width="600" height="180" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Utu (Shamash)</h3>
+                        <p>Sun god associated with justice, truth, and law.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="newsletter" aria-labelledby="newsletter-heading">
+            <h2 id="newsletter-heading">Join the research newsletter</h2>
+            <p>Sign up to receive updates about archaeological discoveries and historical archives.</p>
+            <form id="newsletter-form" novalidate>
+                <div class="form-field">
+                    <label for="full-name">Full name <span aria-hidden="true">(required)</span></label>
+                    <input type="text" id="full-name" name="fullName" autocomplete="name" required
+                           aria-describedby="full-name-hint full-name-error form-message">
+                    <p id="full-name-hint" class="field-help">Enter your first and last name.</p>
+                    <p id="full-name-error" class="field-error"></p>
+                </div>
+                <div class="form-field">
+                    <label for="email-address">Email address <span aria-hidden="true">(required)</span></label>
+                    <input type="email" id="email-address" name="emailAddress" autocomplete="email" required
+                           aria-describedby="email-address-hint email-address-error form-message">
+                    <p id="email-address-hint" class="field-help">Enter a valid email address.</p>
+                    <p id="email-address-error" class="field-error"></p>
+                </div>
+                <div class="form-field">
+                    <label for="research-interest">Area of interest</label>
+                    <select id="research-interest" name="researchInterest"
+                            aria-describedby="research-interest-hint form-message">
+                        <option value="sumer">Sumerian history</option>
+                        <option value="babylon">Babylonian law</option>
+                        <option value="assyria">Assyrian Empire</option>
+                    </select>
+                    <p id="research-interest-hint" class="field-help">Choose the topic you are most interested in.</p>
+                </div>
+                <button id="subscribe-button" type="submit" hidden>Subscribe</button>
+                <p id="form-message" class="form-message" role="status" aria-live="polite" aria-atomic="true"></p>
+            </form>
+        </section>
+
+        <section id="accessibility-report" aria-labelledby="report-heading">
+            <h2 id="report-heading">Accessibility Testing &amp; Comparison Report</h2>
+            <p>This report documents source review and limited browser spot-checks for this project. The comparison column describes common barriers, not test results from a second website. This report does not certify full WCAG 2.1 AA conformance.</p>
+            <p><a href="non_accessibility.html">Open the intentionally non-accessible comparison version</a> to explore these example barriers directly.</p>
+            <h3>Side-by-side comparison</h3>
+            <div class="table-scroll" role="region" aria-label="Accessibility comparison table" tabindex="0">
+                <table>
+                    <caption>Common non-accessible patterns and the corresponding project implementation</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Accessibility area</th>
+                            <th scope="col">Non-Accessible Website: common failure</th>
+                            <th scope="col">Accessible Mesopotamian Heritage Project: implementation</th>
+                            <th scope="col">Review result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Structure and headings</th>
+                            <td>Generic containers, unlabeled navigation, or skipped heading levels make page structure hard to understand.</td>
+                            <td>Native header, navigation, main, sections, articles, and footer; one H1, section H2s, and card/report H3s.</td>
+                            <td><span class="result-pass">Source reviewed</span> (1.3.1, 2.4.6)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Images and accessible names</th>
+                            <td>Missing or unhelpful image alternatives and unnamed form controls hide information.</td>
+                            <td>Six informative images have descriptive alt text; form controls have visible, programmatically associated labels.</td>
+                            <td><span class="result-pass">Source reviewed</span> (1.1.1, 4.1.2)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Keyboard and focus</th>
+                            <td>Pointer-only controls, no skip link, invisible focus, or keyboard traps block navigation.</td>
+                            <td>Native keyboard-operable controls, skip link, high-visibility focus styles, and a native modal dialog.</td>
+                            <td><span class="result-pass">Browser spot-check</span> (2.1.1, 2.4.7)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Contrast and reflow</th>
+                            <td>Low-contrast text and fixed-width layouts make reading difficult at zoom or on small screens.</td>
+                            <td>Sampled text contrast is at least 7.61:1; at 320 CSS px the document has no horizontal page overflow. The data table scrolls within its labeled region.</td>
+                            <td><span class="result-pass">Spot-check</span> (1.4.3, 1.4.10)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Forms and dynamic feedback</th>
+                            <td>Unlabeled fields, no validation, and visual-only messages leave errors unclear.</td>
+                            <td>Every field has a visible label and aria-describedby references to its help/error text and the polite status region. Invalid fields expose aria-invalid and inline errors; valid submission is announced. This demo does not transmit or store data.</td>
+                            <td><span class="result-pass">Browser spot-check</span> (3.3.1, 3.3.2, 4.1.3)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Automated and assistive-technology testing</th>
+                            <td>Unverified assumptions can leave barriers undiscovered.</td>
+                            <td>Semantic markup is ready for testing, but no axe-core result or screen-reader evaluation is claimed.</td>
+                            <td><span class="result-pending">Not run — test before submission</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h3>Test log and next steps</h3>
+            <ul>
+                <li>Browser page structure, accessible names, form success/error feedback, and narrow viewport layout were checked during development.</li>
+                <li>Contrast ratios shown are spot-checks of the site's text color combinations, not a complete audit of every state or image.</li>
+                <li>Run axe DevTools or another WCAG checker; then test keyboard-only use, 200% zoom, and at least one screen reader. Record the tool/version, date, and findings before reporting conformance.</li>
+            </ul>
+            <button type="button" id="report-details-trigger" class="dialog-trigger" aria-haspopup="dialog" hidden>
+                Read the testing limitations
+            </button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Mesopotamian Heritage Project</p>
+        <p>Educational project exploring the history and mythology of ancient Mesopotamia.</p>
+    </footer>
+
+    <dialog id="report-details" aria-labelledby="dialog-heading" aria-describedby="dialog-description">
+        <div class="dialog-content">
+            <h2 id="dialog-heading">Testing limitations</h2>
+            <p id="dialog-description">This project has not been through an axe-core scan or a complete manual WCAG 2.1 AA audit. Browser spot-checks are not certification. Test with assistive technology and document actual findings before claiming conformance.</p>
+            <button type="button" id="dialog-close" autofocus>Close report details</button>
+        </div>
+    </dialog>
+</body>
+</html>
